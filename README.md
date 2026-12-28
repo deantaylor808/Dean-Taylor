@@ -15,7 +15,7 @@
 
 - <b>Promox</b>
 
-  - "filler talking about proxmox"
+  - My personal server started from a need of cloud storage. My wife's phone and my Google accounts storage started to reach capacity and deleting old unused apps, photos, and videos was not useful. Online forums suggested Unraid or TrueNas 
   
 - <b>TrueNas</b>
 
