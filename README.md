@@ -3,7 +3,7 @@
 <h2>Some of my personal projects:</h2>
 
 - <b>DNS blocker</b>
-  - My very first IT project inspired by a tech enthusiast, Linus Sebastian from the Linus Tech Tips YouTube channel. <a href="https://youtu.be/KBXTnrD_Zs4?is=CLnvrhn43E1C6GsQ"> In his video on an open source Network wide ad blocker</a>, I was able to purchase hardware and successfully mount and install a Linux OS, Desktop-less Debian, and the software Pi-hole. Following other quides, and with some trial and error, I configured my router to forward DNS request to this device to compare, allow, and deny any known and unwanted Domain Names by IP. Effectively blocking most unwanted ads and trackers across all devices on my private network.
+  - My very first IT project inspired by a tech enthusiast, Linus Sebastian from the Linus Tech Tips YouTube channel. <a href="https://youtu.be/KBXTnrD_Zs4?is=CLnvrhn43E1C6GsQ"> In his video on an open source Network wide ad blocker</a>, I was able to purchase hardware and successfully mount and install a Linux OS, Desktop-less Debian, and the software, Pi-hole. Following other quides, and with some trial and error, I configured my router to forward DNS request to this device to compare, allow, and deny any known and unwanted Domain Names by IP. Effectively blocking most unwanted ads and trackers across all devices on my private network.
 
 - <b>Raspberry Pi and Linux Distros</b>
   - After completing the Pi-Hole, I started experimenting with other Raspberry Pi hardward and Linux operating systems. This includes: Retro-pi, OpenVPN, Raspberry OS(Raspbian), and Ubuntu.<br/> Through these small projects and experimenting I currently have active homelabs running some of these services.
